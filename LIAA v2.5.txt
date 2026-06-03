@@ -1,0 +1,264 @@
+﻿LEGISLATIVE INTEGRITY AND ACCOUNTABILITY ACT
+Open-Source Model Legislation for Preventing Congressional Financial Conflicts and Protecting Public Trust
+PART I — PURPOSE, FINDINGS, AND CONSTITUTIONAL CONSTRUCTION
+§ 1. Short Title.
+This Act may be cited as the “Legislative Integrity and Accountability Act” or “LIAA.”
+§ 2. Purpose.
+(a) Purpose.
+The purpose of this Act is to prevent real, apparent, and structurally unavoidable financial conflicts of interest by restricting personal trading in issuer-specific financial instruments by Members of Congress, spouses of Members, and senior congressional staff, while preserving access to diversified, non-conflict-bearing investment vehicles.
+(b) Public Trust.
+Public office is a public trust. A person entrusted with legislative power, legislative access, legislative oversight, appropriations authority, committee process, nonpublic governmental information, or public institutional influence should not personally trade in issuer-specific instruments whose value may be affected by public power.
+(c) Nature of the Regulation.
+This Act regulates conflict-bearing financial conduct incident to public office. It does not add a qualification for election, service, seating, ballot access, or continued membership in Congress. It does not punish legislative acts. It does not inquire into legislative motive. It does not restrict ordinary diversified saving, retirement, or broad market participation.
+§ 3. Congressional Findings.
+Congress finds that:
+1. Public confidence in representative government is undermined when Members of Congress, spouses of Members, or senior congressional staff personally trade issuer-specific financial instruments that may be affected by legislation, oversight, appropriations, investigations, committee work, hearings, regulatory pressure, emergency briefings, national-security information, or other nonpublic governmental information.
+2. Members of Congress and senior congressional staff regularly receive, generate, review, or act near nonpublic legislative, oversight, national-security, budgetary, regulatory, and market-sensitive information.
+3. Even when no unlawful insider trading can be proved, personal issuer-specific trading by covered public actors creates an unavoidable public-trust injury because the public cannot reliably determine whether private financial interest, official knowledge, or public duty governed the conduct.
+4. Existing disclosure law, including the STOCK Act, recognizes that Members of Congress and congressional employees are not exempt from duties concerning nonpublic information and public financial reporting. Disclosure alone, however, addresses conflicts after they arise. This Act supplies a prospective conflict-prevention rule.
+5. A prospective conflict-prevention rule is necessary because after-the-fact insider-trading enforcement may require proof of intent, materiality, use of nonpublic information, transaction timing, and market effect in circumstances where the public-trust injury may already have occurred.
+6. A rule that permits diversified mutual funds, diversified index funds, U.S. Treasury securities, broad-based exchange-traded funds, pension funds, target-date funds, and qualified blind trusts preserves ordinary savings, retirement, and market participation while removing the specific conflict created by personal issuer-level trading.
+7. Spousal holdings are included only to prevent evasion of this Act through household financial interests. Spousal coverage is limited by transition periods, permitted investment alternatives, trust options, notice, severability, proportional remedies, and the absence of any ballot, seating, or officeholding consequence for a spouse.
+8. Senior congressional staff are included because they may possess regular access to nonpublic legislative information and may face conflict risks equivalent to those faced by Members.
+9. This Act regulates financial conduct, asset management, disclosure, divestiture, trust structure, and conflict-prevention compliance. It does not regulate, punish, burden, question, or make evidentiary use of legislative acts, votes, speeches, debates, committee deliberations, official legislative motives, or the content of legislative judgment.
+10. This Act is intended to operate consistently with the Qualifications Clauses and related doctrine. It shall not be construed to exclude, expel, disqualify, refuse to seat, or impose any additional constitutional qualification on any Member or Member-elect (Powell v. McCormack, 395 U.S. 486 (1969); U.S. Term Limits, Inc. v. Thornton, 514 U.S. 779 (1995)).
+11. This Act is intended to operate consistently with the Speech or Debate Clause. No enforcement authority may inquire into protected legislative acts or legislative motive, and no protected legislative act may be used as an element, evidentiary basis, or predicate for liability under this Act (U.S. Const. art. I, § 6, cl. 1; United States v. Johnson, 383 U.S. 169 (1966); Gravel v. United States, 408 U.S. 606 (1972); United States v. Brewster, 408 U.S. 501 (1972)).
+12. The public-trust injury addressed by this Act is independent of proof that any specific vote, speech, committee act, or legislative decision was affected by a financial interest. The conflict arises from covered financial conduct by persons entrusted with public legislative power and access to nonpublic governmental information.
+13. Congress has a compelling institutional interest in preserving public confidence that public legislative power is exercised for the public interest and not for personal issuer-specific financial advantage.
+14. Congress also has a compelling institutional interest in protecting each chamber’s deliberative independence by removing financial incentives that could distort public perception of legislative judgment without requiring inquiry into protected legislative acts themselves.
+15. This Act establishes a system of constitutional hygiene: it prevents conflict-bearing financial conduct before it becomes a crisis of proof, trust, legitimacy, or institutional memory.
+§ 4. Constitutional Construction.
+(a) Ethics and Conflict-Prevention Statute.
+This Act shall be construed as an ethics, fiduciary-duty, disclosure, asset-management, and conflict-prevention statute.
+(b) No Added Qualification.
+This Act shall not be construed as an eligibility requirement, ballot-access restriction, seating condition, expulsion mechanism, or additional qualification for congressional office.
+(c) No Legislative-Act Inquiry.
+This Act shall not be construed to authorize inquiry into protected legislative acts, legislative motive, deliberative judgment, committee strategy, legislative purpose, or the content of votes, speeches, debates, reports, hearings, or oversight decisions.
+(d) Objective Financial Conduct.
+Compliance and liability under this Act shall be based on objective financial conduct, covered holdings, disclosure status, beneficial ownership, trust compliance, divestiture compliance, timing, notice, concealment, or knowing evasion.
+(e) Diversified Investment Preserved.
+This Act shall not be construed to prohibit covered individuals from holding diversified, non-conflict-bearing investments permitted by this Act.
+PART II — DEFINITIONS
+§ 5. Definitions.
+As used in this Act:
+1. “Individual Stock” means any equity security in a single company, including options, derivatives, futures, swaps, issuer-specific cryptocurrency, tokenized securities, contracts for difference, or other instruments tied substantially to the performance, ownership, debt, equity, tokenized interest, derivative exposure, or market position of a specific issuer.
+2. “Issuer-Specific Financial Instrument” means any financial instrument whose value substantially depends on the performance, expected performance, ownership, debt, equity, tokenized interest, derivative exposure, or market position of a single issuer or narrow controlled group of issuers.
+3. “Covered Individual” means:
+
+(A) any Member of Congress;
+
+(B) the spouse of a Member of Congress;
+
+(C) senior congressional staff; and
+
+(D) any trust, controlled entity, nominee account, investment vehicle, or legal arrangement through which a person described in subparagraphs (A), (B), or (C) retains beneficial ownership, direction, influence, or effective control over a covered financial interest.
+
+4. “Senior congressional staff” means any congressional employee earning at least the Senior Staff Rate, defined as GS-15, Step 1, or any equivalent compensation threshold established by the applicable chamber, or any employee designated by the applicable ethics authority based on regular access to nonpublic legislative, budgetary, oversight, regulatory, national-security, or market-sensitive information.
+5. “Permitted Investments” means diversified mutual funds, diversified index funds, U.S. Treasury securities, broad-based exchange-traded funds, pension funds, target-date funds, diversified retirement accounts, and other widely held investment vehicles that present minimal issuer-specific conflict risk.
+6. “Qualified Ultra-Blind Trust” means a trust:
+
+(A) managed by an independent trustee approved by an ethics panel;
+
+(B) with no communication between the beneficiary and trustee regarding specific holdings, specific purchases, specific sales, issuer-specific strategy, or sector-specific timing;
+
+(C) requiring the trustee to divest non-permitted assets within 180 days of establishment unless a written hardship extension is granted under this Act;
+
+(D) prohibiting the beneficiary from knowing, directing, controlling, requesting, or influencing specific holdings after establishment; and
+
+(E) requiring annual certification of compliance.
+
+7. “Covered Financial Conduct” means the purchase, sale, trade, retention outside a permitted structure, non-disclosure, late disclosure, concealment, false certification, prohibited control, or knowing evasion of rules governing an Individual Stock or other Issuer-Specific Financial Instrument by a Covered Individual.
+8. “Household Financial Interest” means a financial interest held by a Member, spouse of a Member, dependent child, controlled entity, trust, nominee account, or other arrangement over which a Member or spouse retains beneficial ownership, direction, influence, or effective control.
+9. “Protected Legislative Act” means any act protected by the Speech or Debate Clause, including voting, speaking, debating, introducing legislation, committee deliberation, preparing legislative reports, conducting protected legislative inquiry, or any other act within the legitimate legislative sphere.
+10. “Applicable ethics authority” means the Senate Select Committee on Ethics, the House Committee on Ethics, the Office of Congressional Ethics where applicable, or any successor entity or chamber-designated ethics authority.
+11. “Enforcing authority” means the entity authorized under this Act to conduct audits, issue notices, require corrective action, impose civil administrative penalties, refer matters, or publish compliance determinations, subject to the limitations of this Act.
+12. “Illicit gain” means the amount gained, loss avoided, or benefit retained through prohibited Covered Financial Conduct, calculated without relying on any Protected Legislative Act or inquiry into legislative motive.
+PART III — PROHIBITION AND ASSET MANAGEMENT
+§ 6. Trading Ban.
+(a) General Rule.
+No Covered Individual may purchase, sell, trade, direct, control, or knowingly cause the purchase, sale, trade, or control of Individual Stocks, options, derivatives, futures, swaps, issuer-specific cryptocurrency, or any other Issuer-Specific Financial Instrument while serving as a Member of Congress, spouse of a Member, or senior congressional staff.
+(b) Permitted Investments.
+This prohibition does not apply to diversified mutual funds, diversified index funds, U.S. Treasury securities, broad-based exchange-traded funds, pension funds, target-date funds, diversified retirement accounts, or other diversified investment vehicles that do not create issuer-specific conflict risk.
+(c) Spousal Holdings.
+A spouse of a Member may retain pre-existing Individual Stock holdings only if those holdings are sold, converted to permitted investments, or placed in a Qualified Ultra-Blind Trust within 180 days of the Member assuming office or within 180 days of marriage to a Member, whichever occurs later.
+(d) Staff Holdings.
+Senior congressional staff must divest prohibited holdings, convert them to permitted investments, or place them in a Qualified Ultra-Blind Trust within 180 days of assuming covered employment or receiving covered designation.
+(e) Anti-Evasion.
+No Covered Individual may evade this Act by directing, encouraging, coordinating, permitting, or knowingly benefiting from prohibited issuer-specific trading through a spouse, dependent child, controlled entity, trust, partnership, investment club, private fund, cryptocurrency wallet, nominee, adviser-directed account, or other intermediary.
+(f) No Constructive Qualification.
+Failure to comply with this section shall not prevent a person from appearing on a ballot, being elected, being seated, taking the oath of office, or serving as a Member of Congress. Remedies are limited to those expressly authorized by this Act.
+§ 7. Divestiture and Transition.
+(a) Divestiture Requirement.
+Covered Individuals must divest all prohibited holdings within 180 days of assuming office, beginning covered employment, receiving covered designation, or acquiring covered spousal status, either through direct sale, conversion to permitted investments, or placement in a Qualified Ultra-Blind Trust.
+(b) Hardship Extension.
+The applicable ethics authority may grant one extension of up to 180 additional days if immediate divestiture would impose substantial financial hardship, tax harm disproportionate to the conflict risk, market impracticability, or legal impossibility, provided that the Covered Individual files a public written compliance plan.
+(c) No-Cost Counseling.
+The applicable ethics authority shall provide or arrange no-cost financial counseling to assist Covered Individuals in transitioning to permitted investment structures.
+(d) Independent Trustee.
+A trustee under this Act must be independent, fiduciary-qualified, free from conflicts of interest, and approved under procedures established by the ethics panel.
+(e) No Communication Rule.
+After a Qualified Ultra-Blind Trust is established, the beneficiary may not receive, request, or transmit information concerning specific holdings, specific transactions, issuer-specific exposure, or sector-specific timing, except as required for tax reporting, aggregate value reporting, or compliance certification.
+(f) Trustee Duty.
+A trustee shall act to eliminate prohibited issuer-specific holdings within the statutory transition period and shall certify compliance annually.
+PART IV — TRANSPARENT RECORDKEEPING
+§ 8. Disclosure and Public Portal.
+(a) Disclosure Window.
+All Permitted Transactions exceeding $1,000 must be publicly disclosed within 30 days after the Covered Individual receives notice of the transaction, and in no event later than 45 days after the transaction date, in a machine-readable format.
+(b) Required Disclosure Contents.
+A disclosure must identify:
+   1. the reporting person;
+   2. the type of transaction;
+   3. the date of transaction or date of notice;
+   4. the asset class;
+   5. the value range;
+   6. whether the transaction involved a permitted diversified investment;
+   7. whether the transaction occurred through a Qualified Ultra-Blind Trust; and
+   8. any corrective action taken under this Act.
+(c) Public Portal.
+The Government Accountability Office shall maintain a free, searchable, downloadable public portal containing all required disclosures, enforcement summaries, trust-compliance certifications, audit results, waiver determinations, and anonymized aggregate compliance data.
+(d) No Legislative-Act Inquiry.
+Disclosure obligations under this section require reporting of financial transactions, trust-compliance status, and permitted investment status only. No disclosure form, audit, investigation, or enforcement action may require a Covered Individual to disclose a vote, legislative motive, committee strategy, legislative deliberation, or other Protected Legislative Act.
+(e) Machine-Readable Standard.
+The Government Accountability Office shall establish a uniform machine-readable standard for disclosures to permit public search, bulk download, auditing, and longitudinal comparison.
+(f) Privacy Limitation.
+The public portal shall not disclose personal account numbers, home addresses, Social Security numbers, dependent child names, or other nonessential personal identifiers.
+PART V — ENFORCEMENT AND CONSEQUENCES
+§ 9. Enforcement and Civil Remedies.
+(a) Civil Penalties.
+Failure to comply may result in:
+   1. disgorgement or forfeiture of gains obtained from prohibited Covered Financial Conduct;
+   2. proportional civil fines not exceeding the greater of $50,000 or the amount gained or loss avoided;
+   3. mandatory divestiture, trust placement, corrective disclosure, or certification of compliance; and
+   4. referral to the Department of Justice, Securities and Exchange Commission, applicable chamber ethics authority, or other lawful authority when facts independent of Protected Legislative Acts support such referral.
+(b) Congressional Measures.
+Repeated or willful non-compliance shall disqualify Members from eligibility for committee or subcommittee chair positions for the remainder of the Congress in which the violation is finally determined, unless the relevant chamber adopts a public written finding that extraordinary circumstances require a narrower remedy.
+(c) Enforcement Limitations.
+No enforcing authority may prove a violation of this Act by asking how or why a Member voted, spoke, debated, introduced legislation, participated in committee work, conducted oversight, prepared legislative material, or performed any Protected Legislative Act.
+(d) Objective Compliance Rule.
+Liability under this Act shall be based on objective financial conduct, disclosure status, trust compliance, divestiture compliance, control, beneficial ownership, timing, notice, concealment, or knowing evasion. Liability shall not depend on proof of legislative motive.
+(e) Notice and Cure.
+For a first non-willful violation involving late disclosure, administrative error, or good-faith misunderstanding, the enforcing authority shall provide written notice and a 30-day cure period before imposing a civil fine, unless the violation involved prohibited trading, concealment, false certification, evasion through another person or entity, or substantial conflict risk.
+(f) Due Process.
+Before any final civil penalty, disqualification from committee or subcommittee chair eligibility, trust decertification, public finding of willful non-compliance, or referral based on a finding under this Act, the Covered Individual shall receive written notice, a statement of the financial-conduct basis for the proposed action, an opportunity to respond, and a written final determination.
+(g) No Criminalization by This Act Alone.
+This Act does not create a new criminal offense. Nothing in this Act limits referral or prosecution under otherwise applicable criminal, securities, ethics, false-statement, obstruction, or corruption law when supported by evidence independent of Protected Legislative Acts.
+(h) No Strict Liability for Unknown Spousal Conduct.
+A Member shall not be subject to civil penalties for spousal Covered Financial Conduct unless the enforcing authority proves notice, beneficial ownership, effective control, knowing evasion, failure to file required certifications, or failure to take required corrective action after notice.
+(i) False Certification.
+A knowingly false certification of divestiture, trust compliance, permitted investment status, or disclosure compliance shall constitute a willful violation of this Act.
+§ 10. Burden of Proof.
+(a) General Rule.
+The enforcing authority bears the burden of proving a violation by a preponderance of evidence based on Covered Financial Conduct and other non-privileged evidence.
+(b) Willfulness.
+Willfulness requires proof that the Covered Individual knew of the relevant duty and knowingly failed to comply, knowingly concealed covered conduct, knowingly evaded the Act, or knowingly caused another person or entity to evade the Act.
+(c) No Protected Evidence.
+Protected Legislative Acts, legislative motive, deliberative materials, or privileged legislative communications may not be used to satisfy the burden of proof.
+PART VI — GOVERNANCE AND AUDITING
+§ 11. Governance and Auditing.
+(a) GAO Compliance Audit.
+The Government Accountability Office shall conduct annual compliance audits and publish findings in a public report.
+(b) Ethics Panel.
+The Government Accountability Office shall appoint a five-member ethics panel with expertise in finance, ethics, public administration, securities compliance, or fiduciary governance, and no congressional employment within the preceding five years, to approve blind trusts and trustees.
+(c) Chamber Ethics Coordination.
+Nothing in this Act displaces the authority of either House of Congress to discipline its Members under its own constitutional and rules-based authority. The Government Accountability Office, applicable ethics authorities, and the ethics panel shall administer objective compliance, disclosure, trust certification, and auditing functions under this Act, while respecting each chamber’s internal disciplinary authority.
+(d) Legislative Independence Protection.
+No audit, ethics-panel review, trust-certification proceeding, disclosure review, or enforcement step may require disclosure of Protected Legislative Acts or privileged legislative materials.
+(e) Annual Report.
+The Government Accountability Office shall publish an annual public report including:
+   1. aggregate compliance rates;
+   2. number of disclosures filed;
+   3. number of late filings;
+   4. number of corrective actions;
+   5. number of trust certifications;
+   6. number of enforcement notices;
+   7. number of civil penalties;
+   8. number of referrals;
+   9. average time to resolution; and
+   10. recommendations for modernization.
+(f) Modernization Authority.
+The Government Accountability Office may recommend updates to definitions, disclosure formats, trust standards, transaction categories, asset-class coverage, and portal design to address emerging financial instruments and evasion risks.
+PART VII — COOPERATIVE FEDERALISM AND STATE-LEVEL INTEGRITY SUPPORT
+§ 12. State-Level Integrity Support.
+(a) Grant Program.
+The Department of the Treasury may award grants up to $250,000 to states voluntarily adopting comparable stock-trading bans for state legislators and senior staff, conditioned on matching funds and public reporting.
+(b) Voluntary Adoption.
+Nothing in this section requires any state to adopt a comparable law.
+(c) Model-Law Support.
+Grant funds may be used for ethics infrastructure, disclosure portals, trust-review systems, public education, audit capacity, and technical support.
+(d) Review and Modernization.
+The Government Accountability Office shall publish a comprehensive review every six years assessing the effectiveness of federal and participating state programs and recommending updates for emerging asset classes.
+PART VIII — ANTI-EVASION AND SAFE HARBOR
+§ 13. Anti-Evasion and Safe Harbor.
+(a) Anti-Evasion.
+No Covered Individual may structure transactions, accounts, trusts, entities, spousal arrangements, dependent holdings, private funds, cryptocurrency wallets, derivative exposure, nominee relationships, adviser-directed accounts, or asset transfers for the purpose or effect of avoiding this Act.
+(b) Safe Harbor.
+A Covered Individual who, before engaging in a transaction, trust action, disclosure decision, or corrective action, requests written guidance from the applicable ethics authority, fully discloses all material facts, and follows the written guidance in good faith shall not be subject to civil penalties for that action unless the request contained a material omission or misrepresentation.
+(c) Public Guidance.
+The applicable ethics authority shall publish anonymized advisory guidance sufficient to promote consistent public understanding without disclosing private account information, privileged legislative materials, or Protected Legislative Acts.
+(d) No Safe Harbor for Concealment.
+No safe harbor applies to knowing concealment, false certification, nominee evasion, undisclosed beneficial ownership, or materially incomplete guidance requests.
+PART IX — JUDICIAL REVIEW, CONSTRUCTION, AND SEVERABILITY
+§ 14. Judicial Review.
+(a) Reviewability.
+All final enforcement actions under this Act shall be reviewable under 5 U.S.C. § 706.
+(b) Venue.
+An action seeking review of a final enforcement action may be filed in the United States District Court for the District of Columbia or any other court of competent jurisdiction as provided by law.
+(c) Record.
+Judicial review shall be based on the administrative record, excluding Protected Legislative Acts, privileged legislative materials, legislative motive, or other constitutionally protected materials.
+(d) No Automatic Stay.
+Filing an action for judicial review does not automatically stay a corrective disclosure, divestiture order, or trust-compliance requirement, unless a court finds a substantial likelihood of success on the merits and irreparable harm.
+§ 15. Rule of Constitutional Avoidance.
+If a provision of this Act is susceptible to more than one construction, the construction that preserves its operation as an ethics, fiduciary-duty, disclosure, asset-management, and conflict-prevention statute shall be preferred over any construction that would treat it as a qualification for office, punishment for legislative acts, inquiry into legislative motive, or restriction on protected legislative activity.
+§ 16. Severability.
+(a) General Severability.
+If any provision of this Act, or the application of any provision to any person or circumstance, is held invalid, the remainder of the Act and the application of its provisions to other persons or circumstances shall not be affected.
+(b) Spousal Severability.
+If any provision is held invalid as applied to spouses, the remainder of the Act shall remain in full force and effect for Members, senior congressional staff, controlled entities, trusts, and other non-spousal applications.
+(c) Remedy Severability.
+If any penalty, remedy, disclosure requirement, trust requirement, enforcement mechanism, reauthorization criterion, or committee-eligibility consequence is held invalid, all remaining valid provisions and remedies shall remain in force.
+(d) Speech or Debate Savings Clause.
+If a court determines that a particular inquiry, evidentiary use, enforcement step, or remedy would violate the Speech or Debate Clause, that inquiry, use, step, or remedy shall be severed or narrowed, and the Act shall continue to apply to Covered Financial Conduct proven without protected legislative-act evidence.
+(e) Qualifications Clause Savings Clause.
+If a court determines that any remedy would operate as an additional qualification for congressional office, ballot access, seating, or service, that remedy shall be severed or narrowed, and the Act shall continue to apply through disclosure, divestiture, trust compliance, disgorgement, civil penalties, referrals, and other valid remedies.
+(f) State-Grant Severability.
+If the state-level grant program is held invalid, the federal disclosure, divestiture, trust, enforcement, and congressional-integrity provisions shall remain in full force and effect.
+PART X — SUNSET AND REAUTHORIZATION
+§ 17. Sunset and Reauthorization.
+(a) Sunset.
+This Act shall sunset twelve years after enactment unless reauthorized by Congress or automatically reauthorized under subsection (b).
+(b) Automatic Reauthorization Criteria.
+The Act shall be automatically reauthorized for an additional twelve-year term if, in the final Government Accountability Office review preceding sunset, at least four of the following five metrics are met:
+   1. Conflict Reduction.
+ Documented conflicts of interest among Covered Individuals decrease by at least 80 percent compared to the pre-enactment baseline.
+   2. Disclosure Compliance.
+ Annual disclosure compliance exceeds 95 percent for three consecutive years.
+   3. Blind Trust Utilization.
+ At least 85 percent of Covered Individuals who held prohibited assets have transitioned successfully into Qualified Ultra-Blind Trusts, permitted investments, or divestiture.
+   4. Investigatory Efficiency.
+ Average time from flagged transaction to investigative resolution is under 90 days.
+   5. Public Confidence Indicator.
+ Public trust in Congressional ethics, measured by a statutorily designated survey source or comparable public confidence metric, increases by at least 10 percentage points from the pre-enactment baseline.
+(c) Failure of Criteria.
+If fewer than four metrics are met, the Act shall:
+      1. remain in force;
+      2. enter a 24-month continuation window; and
+      3. require Congress to adopt amendments, reaffirmation, or replacement legislation.
+If Congress fails to act during the continuation window, the Act expires at the end of the 24 months.
+(d) GAO Final Review.
+The Government Accountability Office shall publish a comprehensive review of the Act’s performance no later than 18 months before the sunset date, assessing each metric.
+(e) Baseline Establishment.
+The Government Accountability Office shall establish the pre-enactment baseline for each metric within 18 months after enactment.
+(f) Continuity During Review.
+No pending investigation, disclosure obligation, trust obligation, divestiture obligation, corrective action, or final enforcement action shall be terminated solely because the Act enters a continuation window.
+PART XI — EFFECTIVE DATE
+§ 18. Effective Date.
+(a) General Effective Date.
+This Act shall take effect 180 days after enactment.
+(b) Rulemaking and Implementation.
+The Government Accountability Office, applicable ethics authorities, and ethics panel may begin implementation, guidance, portal development, trustee approval, baseline establishment, and public education immediately upon enactment.
+(c) Existing Holdings.
+Existing covered holdings shall be subject to the transition rules in § 7.
+(d) New Covered Individuals.
+A person who becomes a Covered Individual after the effective date shall comply with the transition rules in § 7 within 180 days after becoming covered.
+Declaration of Generative AI and AI-Assisted Technologies
+During the preparation and revision of this model legislation, the author used generative AI tools to assist with drafting support, language refinement, structural editing, title development, technical organization, and clarity. All substantive legal architecture, policy choices, constitutional framing, scope decisions, statutory design, and final editorial judgments are the author’s own. The author reviewed and approved the final manuscript and takes full responsibility for its content.
