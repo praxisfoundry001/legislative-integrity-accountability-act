@@ -60,8 +60,4 @@ Related work includes the Structural Corruption Disclosure Act, the Continuous O
 
 PDF available via DOI link:
 
-**DOI:** pending Zenodo publication
-
-After Zenodo publication, replace this line with:
-
-**DOI:** https://doi.org/[FINAL_DOI]
+**DOI:** https://doi.org/10.5281/zenodo.20529446
